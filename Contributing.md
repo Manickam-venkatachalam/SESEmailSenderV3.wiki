@@ -7,3 +7,5 @@ We welcome contributions to **SESEmailSenderV3**!
 2. Create a new branch for your feature or bugfix.
 3. Commit your changes with clear messages.
 4. Open a pull request.
+
+**See the [Contribution Guidelines](./CONTRIBUTING.md) for more details.**
