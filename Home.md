@@ -11,4 +11,4 @@
 - **Attachments**: Send files as email attachments directly from S3.
 - **Lightweight**: Built using AWS SDK v3.
 
-Get started quickly with the [Installation](./Installation and Usage) guide.
+Get started quickly with the [Installation](./Installation-and-Usage#-installation) guide.
