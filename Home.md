@@ -1,6 +1,6 @@
 # Welcome to the SESEmailSenderV3 wiki!
 
-**AWSSES-email-senderV3** is a powerful Node.js library for sending emails using AWS SES with support for:
+**SESEmailSenderV3** is a powerful Node.js library for sending emails using AWS SES with support for:
 - Email templates stored in S3.
 - Dynamic placeholders in templates.
 - Attachments fetched from S3.
