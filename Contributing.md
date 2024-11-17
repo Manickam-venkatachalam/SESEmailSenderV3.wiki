@@ -8,4 +8,4 @@ We welcome contributions to **SESEmailSenderV3**!
 3. Commit your changes with clear messages.
 4. Open a pull request.
 
-**See the [Contribution Guidelines](./CONTRIBUTING.md) for more details.**
+**See the [Contribution Guidelines](https://github.com/Manickam-venkatachalam/SESEmailSenderV3/blob/main/contribute.md) for more details.**
