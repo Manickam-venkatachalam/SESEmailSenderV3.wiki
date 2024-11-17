@@ -4,3 +4,4 @@
 
 ```bash
 npm install SESEmailSenderV3
+```
