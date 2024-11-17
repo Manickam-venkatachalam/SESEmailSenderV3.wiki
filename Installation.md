@@ -3,4 +3,4 @@
 Install the package using NPM:
 
 ```bash
-npm install AWSSES-email-senderV3
+npm install SESEmailSenderV3
