@@ -5,3 +5,5 @@
 ```bash
 npm install SESEmailSenderV3
 ```
+
+# # usage
