@@ -13,7 +13,7 @@ npm install SESEmailSenderV3
 Ensure AWS permissions for SES and S3 are configured using either DefaultProvider or explicit AWS credentials.
 
 ```javascript
-const { sendEmail } = require('AWSSES-email-senderV3');
+const { sendEmail } = require('SESEmailSenderV3');
 
 const awsConfigParams = {
   region: 'us-east-1',
